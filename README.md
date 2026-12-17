@@ -1,4 +1,4 @@
-# Bài tập Session 05 — Ex11 & Ex13
+# Bài tập Session 05 — Ex13
 
 ## Cấu trúc thư mục
 - `CNTT2_AIDD_Session05_Ex13/`: Tóm tắt sản phẩm màn Tổng quan (`san-pham.md`), nhật ký giao việc (`ai-log.md`), và ảnh minh chứng (`evidence/`).
